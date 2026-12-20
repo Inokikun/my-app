@@ -15,7 +15,7 @@ class ImageController  extends Controller
     public function showUploadForm()
     {
         \Log::info('ImageController.phpのshowUploadFormメソッド発火');
-        return view('home.aaa');
+        return view('images.upload');
     }
 
     public function store(Request $request)

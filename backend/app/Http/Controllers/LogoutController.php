@@ -9,6 +9,8 @@ class LogoutController extends Controller
 {
     public function logout(Request $request)
     {
+      // file:///C:/Users/owner/Desktop/vue.js,TypeScript,Laravel,docker/reference_file/17.docx
+
         Auth::logout();
 
         $request->session()->invalidate();

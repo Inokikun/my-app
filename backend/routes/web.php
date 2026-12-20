@@ -13,7 +13,8 @@ use Illuminate\Support\Facades\Log;
 
 
 \Log::info('web.php発火');
-Route::get('/', [HomeController::class,'index']);
+Route::get('/', [HomeController::class,'index'])->name('home');
+
 
 //ルートグルーピングしないときはweb.php内に
 //require __DIR__.を書いて目的のルーティングファイルを呼び出し、

@@ -9,7 +9,8 @@
 @section('content')
 {{-- ①vueをbladeへマウント:HTML属性で値を渡す --}}
 <?php
-  // file:///C:/Users/owner/Desktop/vue.js,TypeScript,Laravel,docker/reference_file/.docx
+  // file:///C:/Users/owner/Desktop/vue.js,TypeScript,Laravel,docker/reference_file/11.docx
+  // file:///C:/Users/owner/Desktop/vue.js,TypeScript,Laravel,docker/reference_file/12.docx
 ?>
 
 <div id="login-app"
